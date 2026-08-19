@@ -1,0 +1,54 @@
+/* Estilos para Streamlit */
+.stApp {
+    background-color: #f0f2f6;
+}
+
+.stButton>button {
+    background-color: #1f77b4;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.stButton>button:hover {
+    background-color: #0d5a8b;
+}
+
+.stDataEditor {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.stExpander {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Estilo para tablas */
+.dataframe {
+    font-size: 14px;
+}
+
+/* Estilo para gráficos */
+.stPyplotChart {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Estilo para pestañas */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 5px 5px 0 0;
+    padding: 10px 20px;
+}
+
+/* Estilo para la barra lateral */
+.css-1d391kg {
+    background-color: #f8f9fa;
+}
